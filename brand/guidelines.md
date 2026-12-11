@@ -47,3 +47,7 @@ Previous brand board mockups include **concept-only UI**. AfterGreen currently p
 ## Source assets
 
 All logo SVGs use the approved two-plane artwork. The wordmark in the lockups and the social preview is **outlined** (Inter ExtraBold, kerned, converted to paths), so it renders identically without Inter installed. The social preview's secondary lines are SVG text; `assets/github-social-preview.png` (1280 × 640) is the rendered export to upload under repository Settings → Social preview.
+
+## Website (aftergreen.foldnine.dev)
+
+Since December 2026 the website sits in the FoldNine family: the navy grounds, text colours, Inter type, pill actions and rounded panels of foldnine.dev (`foldnine/foldnine.dev`, `DESIGN.md`). The product keeps its own accents from the mark: Signal Green for what a workflow reports and Incident Coral for what AfterGreen observes. Both are text-safe on the navy grounds. The primary action is a green-to-coral fill with navy type; soft radial washes of the two accents sit behind the hero only. Ivory and charcoal remain the colours of the logo files, the social preview and the README.

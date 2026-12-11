@@ -19,8 +19,8 @@ website/
     └── robots.txt, sitemap.xml
 ```
 
-Colours and type come from [`brand/`](../brand/). Don't add colours; slate and
-signal green are not text-safe on ivory (see `brand/guidelines.md`).
+Grounds, type and shape follow foldnine.dev; the accents are the mark's green
+and coral. See "Website" in [`brand/guidelines.md`](../brand/guidelines.md).
 
 ## Copy rules
 
