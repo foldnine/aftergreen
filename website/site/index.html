@@ -6,8 +6,8 @@
   <title>AfterGreen — Post-deployment verification. Green isn’t proof.</title>
   <meta name="description" content="AfterGreen is an open-source CLI and GitHub Action for post-deployment verification. Install it in one command on Linux, macOS or Windows. It checks the observable outcome of a deploy over HTTP or PostgreSQL and returns VERIFIED, FAILED or UNKNOWN.">
   <link rel="canonical" href="https://aftergreen.foldnine.dev/">
-  <meta name="theme-color" content="#101416">
-  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#070A18">
+  <meta name="color-scheme" content="dark">
 
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/icon-32.png" type="image/png" sizes="32x32">
@@ -73,7 +73,7 @@
   <header class="masthead">
     <div class="wrap masthead__row">
       <a class="masthead__logo" href="/" aria-label="AfterGreen home">
-        <img src="/assets/aftergreen-light.svg" alt="AfterGreen" width="675" height="190">
+        <img src="/assets/aftergreen-on-dark.svg" alt="AfterGreen" width="675" height="190">
       </a>
       <nav class="masthead__nav" aria-label="Sections">
         <ul>
@@ -93,7 +93,7 @@
     <section class="hero" aria-labelledby="hero-title">
       <div class="wrap hero__grid">
         <div class="hero__copy">
-          <p class="kicker">Post-deployment verification <span aria-hidden="true">·</span> Open source <span aria-hidden="true">·</span> v0.1.0 pre-release</p>
+          <p class="kicker"><span>Post-deployment verification</span><span>Open source</span><span>v0.1.0 pre-release</span></p>
           <h1 id="hero-title">Green isn’t proof.</h1>
           <p class="hero__lede">Your pipeline says success. AfterGreen checks whether the expected outcome actually happened.</p>
           <div class="actions">
@@ -140,7 +140,6 @@
     <!-- 01 Problem -->
     <section class="section" id="problem" aria-labelledby="problem-title">
       <div class="wrap section__grid">
-        <p class="section__num" aria-hidden="true">01</p>
         <div class="section__body">
           <h2 id="problem-title">A successful workflow is not a successful deployment.</h2>
           <p class="lede">A green pipeline confirms that the automation ran to completion. It says nothing about what users are now being served or what the database now contains.</p>
@@ -165,7 +164,6 @@
     <!-- 02 Verdicts -->
     <section class="section section--dark" id="verdicts" aria-labelledby="verdicts-title">
       <div class="wrap section__grid">
-        <p class="section__num" aria-hidden="true">02</p>
         <div class="section__body">
           <h2 id="verdicts-title">Three verdicts. No implied success.</h2>
           <p class="lede">Every check ends in exactly one explicit verdict, printed as a word and returned as an exit code.</p>
@@ -196,7 +194,6 @@
     <!-- 03 How it works -->
     <section class="section" id="how" aria-labelledby="how-title">
       <div class="wrap section__grid">
-        <p class="section__num" aria-hidden="true">03</p>
         <div class="section__body">
           <h2 id="how-title">How it works</h2>
 
@@ -234,7 +231,6 @@
     <!-- 04 Install -->
     <section class="section section--rule install" id="install" aria-labelledby="install-title">
       <div class="wrap section__grid">
-        <p class="section__num" aria-hidden="true">04</p>
         <div class="section__body">
           <h2 id="install-title">Install in one command.</h2>
           <p class="lede">Prebuilt binaries for Linux, macOS and Windows on amd64 and arm64. No Go toolchain, no root, no dependencies at run time.</p>
@@ -333,7 +329,6 @@ Expand-Archive $a -DestinationPath "$env:LOCALAPPDATA\aftergreen" -Force
     <!-- 05 Capabilities -->
     <section class="section section--rule" id="capabilities" aria-labelledby="cap-title">
       <div class="wrap section__grid">
-        <p class="section__num" aria-hidden="true">05</p>
         <div class="section__body">
           <h2 id="cap-title">What exists today</h2>
           <p class="lede">AfterGreen is deliberately small. These are the checks in the v0.1.0 release; nothing on this page is planned work.</p>
@@ -386,7 +381,6 @@ Expand-Archive $a -DestinationPath "$env:LOCALAPPDATA\aftergreen" -Force
     <!-- 06 GitHub Action -->
     <section class="section section--dark" id="action" aria-labelledby="action-title">
       <div class="wrap section__grid">
-        <p class="section__num" aria-hidden="true">06</p>
         <div class="section__body">
           <h2 id="action-title">GitHub Actions deployment verification</h2>
           <p class="lede">Add one step after your deploy. The job only stays green if the deployed endpoint really serves the new build.</p>
@@ -434,7 +428,6 @@ Expand-Archive $a -DestinationPath "$env:LOCALAPPDATA\aftergreen" -Force
     <!-- 07 Open source -->
     <section class="section" id="open-source" aria-labelledby="oss-title">
       <div class="wrap section__grid">
-        <p class="section__num" aria-hidden="true">07</p>
         <div class="section__body">
           <h2 id="oss-title">Open source</h2>
           <div class="split">
